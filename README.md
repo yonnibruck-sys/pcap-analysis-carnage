@@ -10,7 +10,7 @@ Wireshark, VirusTotal
 ## Timeline
 - 2021-09-24 16:44:38 UTC – HTTP GET to attirenepal.com downloading documents.zip
 - 16:45:11–16:45:30 – DNS queries to suspicious domains
-- ... – First C2 connection to 185.106.96.158
+- 16:45:30 – First C2 connection to 185.106.96.158
 ## Indicators of Compromise (IOCs)
 | Type | Value | Notes |
 |------|-------|-------|
