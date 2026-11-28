@@ -1,16 +1,20 @@
-# pcap-analysis-carnage
+
 
 # Carnage – PCAP Investigation
 ## Summary
 
 ## Tools
-wireshark, virustotal
+Wireshark, Virustotal
 ## Timeline
-watched the first http packet that there 
-was a downloaded zip file we watched the http flow
+- 2021-09-24 16:44:38 UTC – HTTP GET to <domain> downloading <file>.zip
+- ... – DNS queries to suspicious domains
+- ... – First C2 connection to <IP>
 ## Indicators of Compromise (IOCs)
-zip file
-2 ips of c2 
+| Type | Value | Notes |
+|------|-------|-------|
+| Domain | ... | zip download |
+| File | ... | inside the zip |
+| IP | ... | C2 server |
 ## Wireshark Filters I Used
 timeframe,http and tls 
 ## Lessons Learned
